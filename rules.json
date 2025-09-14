@@ -1,0 +1,32 @@
+[
+    {
+        "id": "R1",
+        "conditions": ["no_internet", "cannot_ping_gateway"],
+        "conclusion": "Router may be down",
+        "solution": "Restart your router and check if it is powered on."
+    },
+    {
+        "id": "R2",
+        "conditions": ["slow_internet", "wifi_signal_weak"],
+        "conclusion": "Poor Wi-Fi signal strength",
+        "solution": "Move closer to the router or reduce interference."
+    },
+    {
+        "id": "R3",
+        "conditions": ["no_internet", "can_ping_gateway", "cannot_access_websites"],
+        "conclusion": "DNS failure",
+        "solution": "Check your DNS settings or use Google DNS (8.8.8.8)."
+    },
+    {
+        "id": "R4",
+        "conditions": ["ip_conflict"],
+        "conclusion": "IP address conflict",
+        "solution": "Assign a unique static IP address to your device."
+    },
+    {
+        "id": "R5",
+        "conditions": ["no_internet", "ethernet_unplugged"],
+        "conclusion": "Ethernet cable unplugged",
+        "solution": "Plug in the Ethernet cable and check for damage."
+    }
+]
